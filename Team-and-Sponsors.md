@@ -9,4 +9,7 @@ Deployment Manager | Tanay | (RPi or AWS).  Deploy Web site.  Establish policy a
 Technical Officer | Ritvik | Works with Teacher, Classroom TOs, and BOF TO's to form TPT lessons and Tech Talk Topics for Trimester.  Also, facilitates learning of Technical Concepts within Scrum Team.
 
 ## Sponsors
-still in development
+Rishi and Arnav --> HackClub
+
+What is HackClub?
+- This is a club on campus that helps students find their interest in coding, and overall become more passionate in the field. 
