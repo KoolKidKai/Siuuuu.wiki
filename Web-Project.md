@@ -8,7 +8,7 @@ Our project is based around the topic of food. Everyone loves food and it is ess
 - Best Restaurants 
 - Best Fast Food places 
 ### Plans
-- Use different API
+- Use different APIs
 - Use a google search bar
 - Look up recipes for each of our favorite foods
 - Design a nice and appealing website for everyone to read easily
