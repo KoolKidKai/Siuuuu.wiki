@@ -1,5 +1,7 @@
 ## Description
-Our project is based around the topic of food. Everyone loves food and it is essential to our health, so who would pass up the opportunity to make a project around something we love?
+Our project is dedicated to the learning, improvement, and utmost enjoyment of coding! We aspire to help beginners improve their coding ability by implementing a series of levels that increase difficulty as they complete the tasks. By the end, they should see themselves as better programmers than before while also having enjoyed the journey. We are Team Siuuuu and are sponsored by Hackclub, a group of coders hoping to teach beginner coders.
+
+
 
 ## Plans/Ideas/Wires
 ### Ideas
