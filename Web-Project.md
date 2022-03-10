@@ -5,10 +5,13 @@ Our project is dedicated to the learning, improvement, and utmost enjoyment of c
 
 ## Plans/Ideas/Wires
 ### Ideas
-- We want to make different databases on foods and beverages
-- Allow people to see foods and recipes for them
-- Best Restaurants 
-- Best Fast Food places 
+- Goal is to have the user interact with the website frequently
+- Beginner coders must be entertained and attracted to the website; needs to be nicely designed
+- Coders will get tasks to complete
+- As they complete tasks, they will move up to different levels of difficulty; almost like a ranking system
+- Each level has harder and harder tasks to complete
+- Option of adding a score for each user as they move up levels
+ 
 ### Plans
 - Use different APIs
 - Use a google search bar
