@@ -13,9 +13,9 @@ Our project is dedicated to the learning, improvement, and utmost enjoyment of c
 - Option of adding a score for each user as they move up levels
  
 ### Plans
-- Use different APIs
-- Use a google search bar
-- Look up recipes for each of our favorite foods
+- Use different APIs to make levels of code
+- Use a google search bar for prizes and different fun gifs
+- Have a music theme playing in the background after completing each level
 - Design a nice and appealing website for everyone to read easily
 ### [Wireframe](https://docs.google.com/drawings/d/1UfPqEDXEEcWHStgHxJzHTTz78GcYTPCZ8vMpj08az-s/edit?usp=sharing)
 
